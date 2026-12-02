@@ -1,7 +1,7 @@
-# New York New Businesses - 2026-10
+# New York New Businesses - 2026-11
 
 Monthly open data from the independent directory at https://nynewbusinesses.com.
-19578 rows in `companies.csv`.
+15619 rows in `companies.csv`.
 
 ## Columns
 
