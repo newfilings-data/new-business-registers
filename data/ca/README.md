@@ -1,7 +1,7 @@
-# California New Businesses - 2026-10
+# California New Businesses - 2026-11
 
 Monthly open data from the independent directory at https://canewbusinesses.com.
-5737 rows in `companies.csv`.
+0 rows in `companies.csv`.
 
 ## Columns
 
