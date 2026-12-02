@@ -1,7 +1,7 @@
-# Texas New Businesses - 2026-10
+# Texas New Businesses - 2026-11
 
 Monthly open data from the independent directory at https://txnewbusinesses.com.
-24437 rows in `companies.csv`.
+22320 rows in `companies.csv`.
 
 ## Columns
 
