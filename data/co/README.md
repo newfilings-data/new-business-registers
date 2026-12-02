@@ -1,7 +1,7 @@
-# Colorado New Businesses - 2026-10
+# Colorado New Businesses - 2026-11
 
 Monthly open data from the independent directory at https://coloradonewbusinesses.com.
-15052 rows in `companies.csv`.
+13531 rows in `companies.csv`.
 
 ## Columns
 
