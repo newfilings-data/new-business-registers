@@ -1,7 +1,7 @@
-# Oregon New Businesses - 2026-10
+# Oregon New Businesses - 2026-11
 
 Monthly open data from the independent directory at https://ornewbusinesses.com.
-4303 rows in `companies.csv`.
+9 rows in `companies.csv`.
 
 ## Columns
 
