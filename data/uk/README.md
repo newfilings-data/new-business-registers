@@ -1,7 +1,7 @@
-# New UK Companies - 2026-10
+# New UK Companies - 2026-11
 
 Monthly open data from the independent directory at https://newcompanies.uk.
-65380 rows in `companies.csv`.
+60737 rows in `companies.csv`.
 
 ## Columns
 
