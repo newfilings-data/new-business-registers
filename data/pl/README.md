@@ -1,7 +1,7 @@
-# Nowe spółki - 2026-10
+# Nowe spółki - 2026-11
 
 Monthly open data from the independent directory at https://nowe-spolki.pl.
-390 rows in `companies.csv`.
+20 rows in `companies.csv`.
 
 ## Columns
 
