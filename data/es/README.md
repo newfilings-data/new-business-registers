@@ -1,7 +1,7 @@
-# Nuevas empresas - 2026-10
+# Nuevas empresas - 2026-11
 
 Monthly open data from the independent directory at https://nuevas-sociedades.es.
-10122 rows in `companies.csv`.
+10958 rows in `companies.csv`.
 
 ## Columns
 
