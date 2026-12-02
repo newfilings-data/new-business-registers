@@ -1,7 +1,7 @@
-# New DOT Numbers - 2026-10
+# New DOT Numbers - 2026-11
 
 Monthly open data from the independent directory at https://newdotnumbers.com.
-8718 rows in `companies.csv`.
+7365 rows in `companies.csv`.
 
 ## Columns
 
