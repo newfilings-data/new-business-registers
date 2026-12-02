@@ -1,7 +1,7 @@
-# New Contractor Licenses - 2026-10
+# New Contractor Licenses - 2026-11
 
 Monthly open data from the independent directory at https://newcontractorlicenses.com.
-229 rows in `companies.csv`.
+0 rows in `companies.csv`.
 
 ## Columns
 
