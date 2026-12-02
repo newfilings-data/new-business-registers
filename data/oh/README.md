@@ -1,7 +1,7 @@
-# Ohio New Businesses - 2026-10
+# Ohio New Businesses - 2026-11
 
 Monthly open data from the independent directory at https://ohionewbusinesses.com.
-461 rows in `companies.csv`.
+515 rows in `companies.csv`.
 
 ## Columns
 
