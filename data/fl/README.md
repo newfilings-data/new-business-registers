@@ -1,7 +1,7 @@
-# Florida New Businesses - 2026-10
+# Florida New Businesses - 2026-11
 
 Monthly open data from the independent directory at https://floridanewbusinesses.com.
-44996 rows in `companies.csv`.
+35253 rows in `companies.csv`.
 
 ## Columns
 
